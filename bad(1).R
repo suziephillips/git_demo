@@ -8,3 +8,5 @@ fun = function(one)
   if(txt == 'hi') 4
   5}
 {
+test_variable = 1
+# creating a new variable to test git staging and committing
